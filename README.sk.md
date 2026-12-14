@@ -1,4 +1,4 @@
-[English](https://github.com/stanochillart/Stopyvsade#readme) · **Slovenčina** · [Čeština](https://stanochillart.github.io/Stopyvsade/cs/)
+[English](https://stanochillart.github.io/Stopyvsade/) · **Slovenčina** · [Čeština](https://stanochillart.github.io/Stopyvsade/cs/)
 
 # Stopy v sade
 
