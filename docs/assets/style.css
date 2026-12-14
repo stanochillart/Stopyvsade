@@ -1,0 +1,188 @@
+:root {
+  --bg: #0e1114;
+  --fg: #e8e4dc;
+  --muted: #9a9488;
+  --line: #2a2f33;
+  --accent: #d4c4a0;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font: 18px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  min-height: 100vh;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 4rem;
+}
+.wrap.wide { max-width: 68rem; }
+.hero { max-width: 36rem; margin-bottom: 2.6rem; }
+.hero h1 { font-size: 2.45rem; }
+.home {
+  font-family: system-ui, sans-serif;
+  font-size: 0.82rem;
+  margin: 0 0 1.15rem;
+}
+.home a {
+  display: inline-block;
+  color: var(--fg);
+  background: #14181c;
+  border: 1px solid var(--line);
+  padding: 0.38rem 0.85rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.home a::before { content: "← "; }
+.home a:hover { text-decoration: none; filter: brightness(1.12); }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16.8rem, 1fr));
+  gap: 0.85rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2.4rem;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  min-height: 10rem;
+  margin: 0;
+  padding: 1.1rem 1.15rem 1.15rem;
+  border: 1px solid var(--line);
+  background: #14181c;
+}
+.card .name { font-size: 1.12rem; margin: 0 0 0.35rem; }
+.card .line {
+  color: var(--muted);
+  font-size: 0.98rem;
+  flex: 1;
+  margin: 0;
+}
+.card .acts {
+  font-family: system-ui, sans-serif;
+  font-size: 0.8rem;
+  margin-top: 0.95rem;
+}
+.card .acts a { margin-right: 0.9rem; }
+.langs {
+  font-family: system-ui, sans-serif;
+  font-size: 0;
+  color: var(--muted);
+  margin-bottom: 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.langs a,
+.langs strong {
+  display: inline-block;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+  color: var(--fg);
+  background: #14181c;
+  border: 1px solid var(--line);
+  padding: 0.32rem 0.7rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.langs a:hover { text-decoration: none; filter: brightness(1.12); }
+.langs strong {
+  font-weight: 600;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.kicker {
+  font-family: system-ui, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 0.6rem;
+}
+h1 {
+  font-size: 2.1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.4rem;
+}
+.tag {
+  font-size: 1.2rem;
+  color: var(--accent);
+  margin: 0 0 1.1rem;
+}
+.meta {
+  font-family: system-ui, sans-serif;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 0 0 2rem;
+}
+.gh-stats:empty { display: none; }
+.dl {
+  display: inline-block;
+  font-family: system-ui, sans-serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  color: var(--bg);
+  background: var(--accent);
+  padding: 0.45rem 0.9rem;
+  border-radius: 2px;
+  text-decoration: none;
+}
+.dl:hover { text-decoration: none; filter: brightness(1.08); }
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 1.6rem 0;
+}
+p { margin: 0 0 0.95rem; }
+footer {
+  margin-top: 2.5rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.list { list-style: none; padding: 0; margin: 0 0 2rem; }
+.list li {
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--line);
+}
+.list .name { font-size: 1.15rem; }
+.list .line { color: var(--muted); font-size: 0.95rem; margin-top: 0.2rem; }
+.list .acts {
+  font-family: system-ui, sans-serif;
+  font-size: 0.82rem;
+  margin-top: 0.35rem;
+  color: var(--muted);
+}
+h2 {
+  font-size: 0.78rem;
+  font-family: system-ui, sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 2rem 0 0.4rem;
+  font-weight: 600;
+}
+
+.shots {
+  display: flex;
+  gap: 0.65rem;
+  overflow-x: auto;
+  margin: 1.4rem 0 0.4rem;
+  padding: 0.15rem 0 0.7rem;
+  -webkit-overflow-scrolling: touch;
+}
+.shots img {
+  height: 22rem;
+  width: auto;
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  background: #000;
+  flex: 0 0 auto;
+}
